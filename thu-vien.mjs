@@ -21,7 +21,7 @@ export const dung = loi => { console.error('\n  ' + loi + '\n'); process.exit(1)
 export const slug = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 // Lưu ảnh kèm mã băm trong tên, nhờ vậy trình duyệt được phép nhớ ảnh vĩnh viễn.
-export async function luuAnh(nguon, thuMuc, ten, { rong = 1080, cat, tiLe, chatLuong = 82 } = {}) {
+export async function luuAnh(nguon, thuMuc, ten, { rong = 1080, cat, tiLe, chatLuong = 82, gop } = {}) {
   let s = sharp(nguon).rotate();
   if (cat) s = sharp(await s.extract(cat).toBuffer());
   if (tiLe) {
@@ -34,8 +34,8 @@ export async function luuAnh(nguon, thuMuc, ten, { rong = 1080, cat, tiLe, chatL
   const bam = createHash('sha1').update(data).digest('hex').slice(0, 8);
   await mkdir(path.join(GOC, 'anh', thuMuc), { recursive: true });
   const f = `${thuMuc}/${ten}-${bam}.webp`;
-  await writeFile(path.join(GOC, 'anh', f), data);
-  return { f, w: info.width, h: info.height, mau: '#' + [...p].slice(0, 3).map(x => x.toString(16).padStart(2, '0')).join('') };
+  if (gop) gop.push(data); else await writeFile(path.join(GOC, 'anh', f), data);
+  return { f, w: info.width, h: info.height, ...(gop && { b: data.length }), mau: '#' + [...p].slice(0, 3).map(x => x.toString(16).padStart(2, '0')).join('') };
 }
 
 // Lấy ảnh từng trang: từ file PDF (mỗi trang một ảnh JPEG) hoặc từ một thư mục ảnh.

@@ -7,18 +7,18 @@
   "phan": [
     {
       "so": 1,
-      "slug": "thanh-giong",
-      "ten": "Thánh Gióng",
+      "slug": "vang-nien-so-khoi",
+      "ten": "Vãng Niên Sơ Khởi",
       "moTa": "Ba mất, mẹ nằm viện, Minh sống qua ngày bằng câu \"con ăn rồi\". Một đêm, cuốn Lĩnh Nam Chích Quái thiếu trang cuối kéo cậu về làng Phù Đổng, trong thân xác một đứa bé tên Gióng. Ba năm không được nói, không được khóc.",
       "biaCoChu": false,
       "bia": {
-        "f": "thanh-giong/bia-0ae0a81b.webp",
+        "f": "vang-nien-so-khoi/bia-0ae0a81b.webp",
         "w": 800,
         "h": 1200,
         "mau": "#392e2b"
       },
       "nen": {
-        "f": "thanh-giong/nen-ec27495e.webp",
+        "f": "vang-nien-so-khoi/nen-ec27495e.webp",
         "w": 1920,
         "h": 1080,
         "mau": "#362f2d"
@@ -30,256 +30,297 @@
           "ten": "Gieo mầm",
           "moTa": "Minh lên lớp chỉ để ngủ. Tan học, cậu cầm về một cuốn truyện cũ thiếu trang cuối.",
           "anh": {
-            "f": "thanh-giong/chuong-1/bia-222daba9.webp",
+            "f": "vang-nien-so-khoi/chuong-1/bia-222daba9.webp",
             "w": 704,
             "h": 396,
             "mau": "#afa38e"
           },
           "trang": [
             {
-              "f": "thanh-giong/chuong-1/001-1d4a6c93.webp",
+              "f": "vang-nien-so-khoi/chuong-1/001-1d4a6c93.webp",
               "w": 756,
               "h": 1346,
+              "b": 91840,
               "mau": "#39332e"
             },
             {
-              "f": "thanh-giong/chuong-1/002-2c08b0d2.webp",
+              "f": "vang-nien-so-khoi/chuong-1/002-98f331f5.webp",
               "w": 756,
               "h": 1346,
+              "b": 105416,
               "mau": "#3d2e28"
             },
             {
-              "f": "thanh-giong/chuong-1/003-0622ef27.webp",
+              "f": "vang-nien-so-khoi/chuong-1/003-0622ef27.webp",
               "w": 756,
               "h": 1346,
+              "b": 92538,
               "mau": "#3a2f2c"
             },
             {
-              "f": "thanh-giong/chuong-1/004-16e0982c.webp",
+              "f": "vang-nien-so-khoi/chuong-1/004-16e0982c.webp",
               "w": 756,
               "h": 1346,
+              "b": 84726,
               "mau": "#524442"
             },
             {
-              "f": "thanh-giong/chuong-1/005-742f97ad.webp",
+              "f": "vang-nien-so-khoi/chuong-1/005-ee70195c.webp",
               "w": 756,
               "h": 1346,
+              "b": 66932,
               "mau": "#2f2826"
             },
             {
-              "f": "thanh-giong/chuong-1/006-1dd47555.webp",
+              "f": "vang-nien-so-khoi/chuong-1/006-1dd47555.webp",
               "w": 756,
               "h": 1346,
+              "b": 103820,
               "mau": "#a89d8a"
             },
             {
-              "f": "thanh-giong/chuong-1/007-72c152fa.webp",
+              "f": "vang-nien-so-khoi/chuong-1/007-72c152fa.webp",
               "w": 756,
               "h": 1346,
+              "b": 61884,
               "mau": "#c2b5a3"
             },
             {
-              "f": "thanh-giong/chuong-1/008-a41e422b.webp",
+              "f": "vang-nien-so-khoi/chuong-1/008-a41e422b.webp",
               "w": 756,
               "h": 1346,
+              "b": 77890,
               "mau": "#aea18f"
             },
             {
-              "f": "thanh-giong/chuong-1/009-727c97f9.webp",
+              "f": "vang-nien-so-khoi/chuong-1/009-727c97f9.webp",
               "w": 756,
               "h": 1346,
+              "b": 97560,
               "mau": "#cbc7c4"
             },
             {
-              "f": "thanh-giong/chuong-1/010-6a16fff6.webp",
+              "f": "vang-nien-so-khoi/chuong-1/010-6a16fff6.webp",
               "w": 756,
               "h": 1346,
+              "b": 79982,
               "mau": "#d8d5cf"
             },
             {
-              "f": "thanh-giong/chuong-1/011-cc64b9ba.webp",
+              "f": "vang-nien-so-khoi/chuong-1/011-cc64b9ba.webp",
               "w": 756,
               "h": 1346,
+              "b": 88216,
               "mau": "#b6aa9e"
             },
             {
-              "f": "thanh-giong/chuong-1/012-36c719a2.webp",
+              "f": "vang-nien-so-khoi/chuong-1/012-36c719a2.webp",
               "w": 756,
               "h": 1346,
+              "b": 73324,
               "mau": "#c1b7af"
             },
             {
-              "f": "thanh-giong/chuong-1/013-20bb01f2.webp",
+              "f": "vang-nien-so-khoi/chuong-1/013-20bb01f2.webp",
               "w": 756,
               "h": 1346,
+              "b": 98350,
               "mau": "#cec9bf"
             },
             {
-              "f": "thanh-giong/chuong-1/014-52d9ac38.webp",
+              "f": "vang-nien-so-khoi/chuong-1/014-52d9ac38.webp",
               "w": 756,
               "h": 1346,
+              "b": 87404,
               "mau": "#aea294"
             },
             {
-              "f": "thanh-giong/chuong-1/015-6832d98f.webp",
+              "f": "vang-nien-so-khoi/chuong-1/015-6832d98f.webp",
               "w": 756,
               "h": 1346,
+              "b": 63770,
               "mau": "#ddd5ca"
             },
             {
-              "f": "thanh-giong/chuong-1/016-61f679bd.webp",
+              "f": "vang-nien-so-khoi/chuong-1/016-61f679bd.webp",
               "w": 756,
               "h": 1346,
+              "b": 54470,
               "mau": "#e6ded7"
             },
             {
-              "f": "thanh-giong/chuong-1/017-c562cd64.webp",
+              "f": "vang-nien-so-khoi/chuong-1/017-c562cd64.webp",
               "w": 756,
               "h": 1346,
+              "b": 73926,
               "mau": "#c3bba9"
             },
             {
-              "f": "thanh-giong/chuong-1/018-8f804d68.webp",
+              "f": "vang-nien-so-khoi/chuong-1/018-8f804d68.webp",
               "w": 756,
               "h": 1346,
+              "b": 96308,
               "mau": "#e0d9ce"
             },
             {
-              "f": "thanh-giong/chuong-1/019-4dbcd913.webp",
+              "f": "vang-nien-so-khoi/chuong-1/019-4dbcd913.webp",
               "w": 756,
               "h": 1346,
+              "b": 76078,
               "mau": "#cdc9c5"
             },
             {
-              "f": "thanh-giong/chuong-1/020-40f312e0.webp",
+              "f": "vang-nien-so-khoi/chuong-1/020-40f312e0.webp",
               "w": 756,
               "h": 1346,
+              "b": 95506,
               "mau": "#c1ac96"
             },
             {
-              "f": "thanh-giong/chuong-1/021-3f4dcb0e.webp",
+              "f": "vang-nien-so-khoi/chuong-1/021-3f4dcb0e.webp",
               "w": 756,
               "h": 1346,
+              "b": 38558,
               "mau": "#73716d"
             },
             {
-              "f": "thanh-giong/chuong-1/022-bd89f39a.webp",
+              "f": "vang-nien-so-khoi/chuong-1/022-bd89f39a.webp",
               "w": 756,
               "h": 1346,
+              "b": 78174,
               "mau": "#c4c3bc"
             },
             {
-              "f": "thanh-giong/chuong-1/023-fb4fe803.webp",
+              "f": "vang-nien-so-khoi/chuong-1/023-fb4fe803.webp",
               "w": 756,
               "h": 1346,
+              "b": 76438,
               "mau": "#d5d1ce"
             },
             {
-              "f": "thanh-giong/chuong-1/024-c667d2a5.webp",
+              "f": "vang-nien-so-khoi/chuong-1/024-c667d2a5.webp",
               "w": 756,
               "h": 1346,
+              "b": 57396,
               "mau": "#d3d9d2"
             },
             {
-              "f": "thanh-giong/chuong-1/025-61573037.webp",
+              "f": "vang-nien-so-khoi/chuong-1/025-61573037.webp",
               "w": 756,
               "h": 1346,
+              "b": 111888,
               "mau": "#b0a596"
             },
             {
-              "f": "thanh-giong/chuong-1/026-408731f6.webp",
+              "f": "vang-nien-so-khoi/chuong-1/026-408731f6.webp",
               "w": 756,
               "h": 1346,
+              "b": 111082,
               "mau": "#9c9386"
             },
             {
-              "f": "thanh-giong/chuong-1/027-c342a200.webp",
+              "f": "vang-nien-so-khoi/chuong-1/027-c342a200.webp",
               "w": 756,
               "h": 1346,
+              "b": 98858,
               "mau": "#79736e"
             },
             {
-              "f": "thanh-giong/chuong-1/028-a648df08.webp",
+              "f": "vang-nien-so-khoi/chuong-1/028-a648df08.webp",
               "w": 756,
               "h": 1346,
+              "b": 139654,
               "mau": "#988c80"
             },
             {
-              "f": "thanh-giong/chuong-1/029-046206fc.webp",
+              "f": "vang-nien-so-khoi/chuong-1/029-046206fc.webp",
               "w": 756,
               "h": 1346,
+              "b": 109390,
               "mau": "#606362"
             },
             {
-              "f": "thanh-giong/chuong-1/030-1df345e8.webp",
+              "f": "vang-nien-so-khoi/chuong-1/030-1df345e8.webp",
               "w": 756,
               "h": 1346,
+              "b": 76976,
               "mau": "#535b62"
             },
             {
-              "f": "thanh-giong/chuong-1/031-a7c632be.webp",
+              "f": "vang-nien-so-khoi/chuong-1/031-a7c632be.webp",
               "w": 756,
               "h": 1346,
+              "b": 51226,
               "mau": "#303437"
             },
             {
-              "f": "thanh-giong/chuong-1/032-32e7af81.webp",
+              "f": "vang-nien-so-khoi/chuong-1/032-32e7af81.webp",
               "w": 756,
               "h": 1346,
+              "b": 72554,
               "mau": "#898b8d"
             },
             {
-              "f": "thanh-giong/chuong-1/033-2fa3cf3d.webp",
+              "f": "vang-nien-so-khoi/chuong-1/033-2fa3cf3d.webp",
               "w": 756,
               "h": 1346,
+              "b": 113652,
               "mau": "#bcaa99"
             },
             {
-              "f": "thanh-giong/chuong-1/034-c564a649.webp",
+              "f": "vang-nien-so-khoi/chuong-1/034-c564a649.webp",
               "w": 756,
               "h": 1346,
+              "b": 113446,
               "mau": "#a7998c"
             },
             {
-              "f": "thanh-giong/chuong-1/035-59d3c95d.webp",
+              "f": "vang-nien-so-khoi/chuong-1/035-59d3c95d.webp",
               "w": 756,
               "h": 1346,
+              "b": 97846,
               "mau": "#8c8f8c"
             },
             {
-              "f": "thanh-giong/chuong-1/036-1f79405a.webp",
+              "f": "vang-nien-so-khoi/chuong-1/036-1f79405a.webp",
               "w": 756,
               "h": 1346,
+              "b": 70134,
               "mau": "#6c6d71"
             },
             {
-              "f": "thanh-giong/chuong-1/037-05a93200.webp",
+              "f": "vang-nien-so-khoi/chuong-1/037-05a93200.webp",
               "w": 756,
               "h": 1346,
+              "b": 112106,
               "mau": "#313c41"
             },
             {
-              "f": "thanh-giong/chuong-1/038-69046615.webp",
+              "f": "vang-nien-so-khoi/chuong-1/038-69046615.webp",
               "w": 756,
               "h": 1346,
+              "b": 60152,
               "mau": "#6c6e6f"
             },
             {
-              "f": "thanh-giong/chuong-1/039-46d7a694.webp",
+              "f": "vang-nien-so-khoi/chuong-1/039-46d7a694.webp",
               "w": 756,
               "h": 1346,
+              "b": 45274,
               "mau": "#1d1e22"
             },
             {
-              "f": "thanh-giong/chuong-1/040-df3632f0.webp",
+              "f": "vang-nien-so-khoi/chuong-1/040-df3632f0.webp",
               "w": 756,
               "h": 1346,
+              "b": 56150,
               "mau": "#55504f"
             },
             {
-              "f": "thanh-giong/chuong-1/041-6f811770.webp",
+              "f": "vang-nien-so-khoi/chuong-1/041-6f811770.webp",
               "w": 756,
               "h": 1346,
+              "b": 63484,
               "mau": "#2b2d2e"
             }
           ]
@@ -290,281 +331,1418 @@
           "ten": "Ba năm im lặng",
           "moTa": "Tỉnh dậy trong nôi, Minh có một hệ thống, 1095 ngày chờ sứ giả và một cái miệng bị khóa.",
           "anh": {
-            "f": "thanh-giong/chuong-2/bia-ee04f246.webp",
+            "f": "vang-nien-so-khoi/chuong-2/bia-ee04f246.webp",
             "w": 674,
             "h": 379,
             "mau": "#4b5b63"
           },
           "trang": [
             {
-              "f": "thanh-giong/chuong-2/001-91fb2c81.webp",
+              "f": "vang-nien-so-khoi/chuong-2/001-91fb2c81.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#4b3f31"
+              "mau": "#4b3f31",
+              "b": 65326
             },
             {
-              "f": "thanh-giong/chuong-2/002-5f299396.webp",
+              "f": "vang-nien-so-khoi/chuong-2/002-5f299396.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#9b8571"
+              "mau": "#9b8571",
+              "b": 125062
             },
             {
-              "f": "thanh-giong/chuong-2/003-4972cfa7.webp",
+              "f": "vang-nien-so-khoi/chuong-2/003-4972cfa7.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#a29082"
+              "mau": "#a29082",
+              "b": 69090
             },
             {
-              "f": "thanh-giong/chuong-2/004-a9a831c6.webp",
+              "f": "vang-nien-so-khoi/chuong-2/004-a9a831c6.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#323232"
+              "mau": "#323232",
+              "b": 90950
             },
             {
-              "f": "thanh-giong/chuong-2/005-c555ae81.webp",
+              "f": "vang-nien-so-khoi/chuong-2/005-c555ae81.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#ae957b"
+              "mau": "#ae957b",
+              "b": 112076
             },
             {
-              "f": "thanh-giong/chuong-2/006-54822608.webp",
+              "f": "vang-nien-so-khoi/chuong-2/006-54822608.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#7c7f7c"
+              "mau": "#7c7f7c",
+              "b": 94928
             },
             {
-              "f": "thanh-giong/chuong-2/007-20770c84.webp",
+              "f": "vang-nien-so-khoi/chuong-2/007-20770c84.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#8d7c6b"
+              "mau": "#8d7c6b",
+              "b": 100660
             },
             {
-              "f": "thanh-giong/chuong-2/008-aba6d80b.webp",
+              "f": "vang-nien-so-khoi/chuong-2/008-aba6d80b.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#928a82"
+              "mau": "#928a82",
+              "b": 95444
             },
             {
-              "f": "thanh-giong/chuong-2/009-0ba327b8.webp",
+              "f": "vang-nien-so-khoi/chuong-2/009-0ba327b8.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#90887f"
+              "mau": "#90887f",
+              "b": 103426
             },
             {
-              "f": "thanh-giong/chuong-2/010-269e39f1.webp",
+              "f": "vang-nien-so-khoi/chuong-2/010-269e39f1.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#9d8f7f"
+              "mau": "#9d8f7f",
+              "b": 128770
             },
             {
-              "f": "thanh-giong/chuong-2/011-0f5d2e16.webp",
+              "f": "vang-nien-so-khoi/chuong-2/011-0f5d2e16.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#98887e"
+              "mau": "#98887e",
+              "b": 77016
             },
             {
-              "f": "thanh-giong/chuong-2/012-d16e34da.webp",
+              "f": "vang-nien-so-khoi/chuong-2/012-d16e34da.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#584938"
+              "mau": "#584938",
+              "b": 131226
             },
             {
-              "f": "thanh-giong/chuong-2/013-6a9e309d.webp",
+              "f": "vang-nien-so-khoi/chuong-2/013-6a9e309d.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#ae957d"
+              "mau": "#ae957d",
+              "b": 141126
             },
             {
-              "f": "thanh-giong/chuong-2/014-7e187568.webp",
+              "f": "vang-nien-so-khoi/chuong-2/014-7e187568.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#a28b73"
+              "mau": "#a28b73",
+              "b": 138392
             },
             {
-              "f": "thanh-giong/chuong-2/015-5596690e.webp",
+              "f": "vang-nien-so-khoi/chuong-2/015-5596690e.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#ada195"
+              "mau": "#ada195",
+              "b": 97450
             },
             {
-              "f": "thanh-giong/chuong-2/016-760189c3.webp",
+              "f": "vang-nien-so-khoi/chuong-2/016-760189c3.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#a5968e"
+              "mau": "#a5968e",
+              "b": 77548
             },
             {
-              "f": "thanh-giong/chuong-2/017-743e099c.webp",
+              "f": "vang-nien-so-khoi/chuong-2/017-743e099c.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#9d9688"
+              "mau": "#9d9688",
+              "b": 128010
             },
             {
-              "f": "thanh-giong/chuong-2/018-4f9f3280.webp",
+              "f": "vang-nien-so-khoi/chuong-2/018-4f9f3280.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#928175"
+              "mau": "#928175",
+              "b": 127404
             },
             {
-              "f": "thanh-giong/chuong-2/019-e2af5a71.webp",
+              "f": "vang-nien-so-khoi/chuong-2/019-e2af5a71.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#d5c7b7"
+              "mau": "#d5c7b7",
+              "b": 114060
             },
             {
-              "f": "thanh-giong/chuong-2/020-ef8d0f06.webp",
+              "f": "vang-nien-so-khoi/chuong-2/020-ef8d0f06.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#877c70"
+              "mau": "#877c70",
+              "b": 114648
             },
             {
-              "f": "thanh-giong/chuong-2/021-931d0ae5.webp",
+              "f": "vang-nien-so-khoi/chuong-2/021-931d0ae5.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#656263"
+              "mau": "#656263",
+              "b": 91760
             },
             {
-              "f": "thanh-giong/chuong-2/022-4d4c47a8.webp",
+              "f": "vang-nien-so-khoi/chuong-2/022-4d4c47a8.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#6a777b"
+              "mau": "#6a777b",
+              "b": 92910
             },
             {
-              "f": "thanh-giong/chuong-2/023-681b2e2b.webp",
+              "f": "vang-nien-so-khoi/chuong-2/023-681b2e2b.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#71828a"
+              "mau": "#71828a",
+              "b": 66540
             },
             {
-              "f": "thanh-giong/chuong-2/024-2d430b3a.webp",
+              "f": "vang-nien-so-khoi/chuong-2/024-2d430b3a.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#cbc5c0"
+              "mau": "#cbc5c0",
+              "b": 102732
             },
             {
-              "f": "thanh-giong/chuong-2/025-95e23bf9.webp",
+              "f": "vang-nien-so-khoi/chuong-2/025-95e23bf9.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#b2aaa1"
+              "mau": "#b2aaa1",
+              "b": 114612
             },
             {
-              "f": "thanh-giong/chuong-2/026-b700a5dc.webp",
+              "f": "vang-nien-so-khoi/chuong-2/026-b700a5dc.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#bab0a6"
+              "mau": "#bab0a6",
+              "b": 98350
             },
             {
-              "f": "thanh-giong/chuong-2/027-9eeeadae.webp",
+              "f": "vang-nien-so-khoi/chuong-2/027-9eeeadae.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#b1ada5"
+              "mau": "#b1ada5",
+              "b": 91870
             },
             {
-              "f": "thanh-giong/chuong-2/028-24328a1c.webp",
+              "f": "vang-nien-so-khoi/chuong-2/028-24328a1c.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#bcbab8"
+              "mau": "#bcbab8",
+              "b": 76800
             },
             {
-              "f": "thanh-giong/chuong-2/029-9249f2c3.webp",
+              "f": "vang-nien-so-khoi/chuong-2/029-9249f2c3.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#656c6c"
+              "mau": "#656c6c",
+              "b": 98282
             },
             {
-              "f": "thanh-giong/chuong-2/030-a2c9507e.webp",
+              "f": "vang-nien-so-khoi/chuong-2/030-a2c9507e.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#aea296"
+              "mau": "#aea296",
+              "b": 135200
             },
             {
-              "f": "thanh-giong/chuong-2/031-f3b6c14b.webp",
+              "f": "vang-nien-so-khoi/chuong-2/031-f3b6c14b.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#858382"
+              "mau": "#858382",
+              "b": 123564
             },
             {
-              "f": "thanh-giong/chuong-2/032-4c04cfcf.webp",
+              "f": "vang-nien-so-khoi/chuong-2/032-4c04cfcf.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#acada6"
+              "mau": "#acada6",
+              "b": 150788
             },
             {
-              "f": "thanh-giong/chuong-2/033-8a76394f.webp",
+              "f": "vang-nien-so-khoi/chuong-2/033-8a76394f.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#a89d8c"
+              "mau": "#a89d8c",
+              "b": 112792
             },
             {
-              "f": "thanh-giong/chuong-2/034-4dae3828.webp",
+              "f": "vang-nien-so-khoi/chuong-2/034-4dae3828.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#b5aca1"
+              "mau": "#b5aca1",
+              "b": 98054
             },
             {
-              "f": "thanh-giong/chuong-2/035-f4ba9d23.webp",
+              "f": "vang-nien-so-khoi/chuong-2/035-f4ba9d23.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#89785e"
+              "mau": "#89785e",
+              "b": 117900
             },
             {
-              "f": "thanh-giong/chuong-2/036-7794df95.webp",
+              "f": "vang-nien-so-khoi/chuong-2/036-7794df95.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#c0b7b1"
+              "mau": "#c0b7b1",
+              "b": 91240
             },
             {
-              "f": "thanh-giong/chuong-2/037-aa7ad3ec.webp",
+              "f": "vang-nien-so-khoi/chuong-2/037-aa7ad3ec.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#8a8078"
+              "mau": "#8a8078",
+              "b": 96408
             },
             {
-              "f": "thanh-giong/chuong-2/038-ce8b49e3.webp",
+              "f": "vang-nien-so-khoi/chuong-2/038-ce8b49e3.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#96887a"
+              "mau": "#96887a",
+              "b": 103410
             },
             {
-              "f": "thanh-giong/chuong-2/039-09c59990.webp",
+              "f": "vang-nien-so-khoi/chuong-2/039-09c59990.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#a5917f"
+              "mau": "#a5917f",
+              "b": 104038
             },
             {
-              "f": "thanh-giong/chuong-2/040-d6ebeefb.webp",
+              "f": "vang-nien-so-khoi/chuong-2/040-d6ebeefb.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#827565"
+              "mau": "#827565",
+              "b": 92302
             },
             {
-              "f": "thanh-giong/chuong-2/041-3e9b4326.webp",
+              "f": "vang-nien-so-khoi/chuong-2/041-3e9b4326.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#67605e"
+              "mau": "#67605e",
+              "b": 70450
             },
             {
-              "f": "thanh-giong/chuong-2/042-f3ef5ff4.webp",
+              "f": "vang-nien-so-khoi/chuong-2/042-f3ef5ff4.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#ac9e91"
+              "mau": "#ac9e91",
+              "b": 110742
             },
             {
-              "f": "thanh-giong/chuong-2/043-2c807053.webp",
+              "f": "vang-nien-so-khoi/chuong-2/043-2c807053.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#8e8377"
+              "mau": "#8e8377",
+              "b": 83918
             },
             {
-              "f": "thanh-giong/chuong-2/044-b910356c.webp",
+              "f": "vang-nien-so-khoi/chuong-2/044-b910356c.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#353130"
+              "mau": "#353130",
+              "b": 73412
             },
             {
-              "f": "thanh-giong/chuong-2/045-9e7e2cce.webp",
+              "f": "vang-nien-so-khoi/chuong-2/045-9e7e2cce.webp",
               "w": 756,
               "h": 1346,
-              "mau": "#24252b"
+              "mau": "#24252b",
+              "b": 58546
+            }
+          ]
+        },
+        {
+          "so": 3,
+          "slug": "chuong-3",
+          "ten": "Sứ giả",
+          "moTa": "Giặc Ân kéo sang. Sứ giả đi mười bảy làng vẫn chưa tìm ra người phá được giặc, chỉ còn Phù Đổng.",
+          "anh": {
+            "f": "vang-nien-so-khoi/chuong-3/bia-df35b438.webp",
+            "w": 756,
+            "h": 425,
+            "mau": "#7c8383"
+          },
+          "trang": [
+            {
+              "f": "vang-nien-so-khoi/chuong-3/001-d7d4d468.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 106696,
+              "mau": "#8b7e77"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/002-985177de.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 77972,
+              "mau": "#7d7a7d"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/003-1ce4c997.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 88492,
+              "mau": "#777478"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/004-a03db064.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 102418,
+              "mau": "#967466"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/005-1b47435a.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 86754,
+              "mau": "#252221"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/006-e316b633.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 131596,
+              "mau": "#83817d"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/007-4089c4ae.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 137638,
+              "mau": "#837f7c"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/008-b7530f6c.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 131878,
+              "mau": "#8d8b8a"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/009-2e3f6858.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 118552,
+              "mau": "#8f8478"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/010-256f08f1.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 125820,
+              "mau": "#9d9382"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/011-c91fd3e1.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 131196,
+              "mau": "#7e7873"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/012-e14452f2.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 143724,
+              "mau": "#8a837f"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/013-0b4b3e39.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 103830,
+              "mau": "#99938e"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/014-d6888121.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 99492,
+              "mau": "#868483"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/015-d273f672.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 91906,
+              "mau": "#726e6b"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/016-31ab4a65.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 82834,
+              "mau": "#b7ada3"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/017-eb5a86ca.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 83360,
+              "mau": "#c5c6bf"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/018-4c21c127.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 88544,
+              "mau": "#c2bfb7"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/019-2ab5d691.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 90556,
+              "mau": "#a1a19f"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/020-4293629e.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 63740,
+              "mau": "#828282"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/021-3455704b.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 67624,
+              "mau": "#6e777a"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/022-1cbd7209.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 77466,
+              "mau": "#c4c3bc"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/023-deea1e93.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 86380,
+              "mau": "#d5d0c6"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/024-257931c7.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 86452,
+              "mau": "#828a8e"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/025-38d7259b.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 88726,
+              "mau": "#8d8c88"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/026-32cf382f.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 97272,
+              "mau": "#bab5ae"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/027-3fc47358.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 90770,
+              "mau": "#c6c0b9"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/028-dd01b9a2.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 77248,
+              "mau": "#828486"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/029-336372d7.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 84182,
+              "mau": "#b1a192"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/030-87a966eb.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 84498,
+              "mau": "#b1afae"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/031-c82e14fa.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 48238,
+              "mau": "#d3ccc3"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/032-7c6042ea.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 80572,
+              "mau": "#bfb5a9"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/033-702dcc14.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 84502,
+              "mau": "#aa9f93"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/034-2422becb.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 74448,
+              "mau": "#cdc7c0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/035-36913342.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 74404,
+              "mau": "#c1b9b0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/036-c890ff6e.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 101932,
+              "mau": "#b8aea4"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/037-e0ac871d.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 92858,
+              "mau": "#c1bcb5"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/038-bde01d4e.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 81358,
+              "mau": "#b9b1a8"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/039-b92bccf0.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 82558,
+              "mau": "#a6988b"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-3/040-e9f1022a.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 88986,
+              "mau": "#38322f"
+            }
+          ]
+        },
+        {
+          "so": 4,
+          "slug": "chuong-4",
+          "ten": "Ngựa sắt",
+          "moTa": "Gióng xin vua một con ngựa sắt, một cây roi sắt, một bộ giáp sắt. Trong lúc chờ rèn, cả làng góp gạo nuôi cậu lớn.",
+          "anh": {
+            "f": "vang-nien-so-khoi/chuong-4/bia-711b5f76.webp",
+            "w": 666,
+            "h": 375,
+            "mau": "#514940"
+          },
+          "trang": [
+            {
+              "f": "vang-nien-so-khoi/chuong-4/001-1814d48f.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 78880,
+              "mau": "#c4c7c6"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/002-ef97978c.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 91296,
+              "mau": "#c4bdb0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/003-1e2e66de.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 88332,
+              "mau": "#9e9c96"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/004-97ad28bd.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 80516,
+              "mau": "#bfbab0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/005-093a6967.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 85204,
+              "mau": "#c3baaf"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/006-4d624264.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 71176,
+              "mau": "#a7b0b2"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/007-15899c58.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 102816,
+              "mau": "#2f2c26"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/008-2b0e1e40.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 82162,
+              "mau": "#a59d94"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/009-b4b5fbf3.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 87814,
+              "mau": "#b8b4ac"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/010-31fdfdb5.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 87220,
+              "mau": "#a39585"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/011-832e302f.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 89678,
+              "mau": "#bdb7b0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/012-64c3dda9.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 89748,
+              "mau": "#a8a198"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/013-cfaee293.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 91234,
+              "mau": "#a19b94"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/014-26c79e2f.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 93874,
+              "mau": "#969794"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/015-ceee3934.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 95714,
+              "mau": "#c8c5bd"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/016-36110c0d.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 84964,
+              "mau": "#b6afa6"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/017-c5d7ccb7.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 77176,
+              "mau": "#c3bdb6"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/018-32044a86.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 69938,
+              "mau": "#c5bfb8"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/019-22daf469.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 73382,
+              "mau": "#75797c"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/020-fd48d2de.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 103894,
+              "mau": "#737471"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/021-374abf7a.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 86102,
+              "mau": "#787876"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/022-37a4d8e2.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 67220,
+              "mau": "#b4a998"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/023-17944e25.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 92906,
+              "mau": "#cec9bf"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/024-3cb4c7b3.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 89108,
+              "mau": "#b3a99f"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/025-1bf6a6c5.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 75474,
+              "mau": "#c6c1b7"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/026-309f38e2.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 82634,
+              "mau": "#bab2a9"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/027-306f39fb.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 83896,
+              "mau": "#767470"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/028-bf0586e7.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 87308,
+              "mau": "#bfbab0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/029-326367b3.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 111288,
+              "mau": "#966c64"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/030-777bfbbe.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 92656,
+              "mau": "#b3aa9d"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/031-3eb1f5d4.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 84052,
+              "mau": "#a7a5a1"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/032-b5c2207f.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 83942,
+              "mau": "#92908e"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/033-91884cb9.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 75122,
+              "mau": "#787a79"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/034-91e93296.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 69230,
+              "mau": "#76787a"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/035-3ccab470.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 86094,
+              "mau": "#ab9f96"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/036-9a6717f1.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 78084,
+              "mau": "#abb1ab"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/037-5d68368e.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 73042,
+              "mau": "#96908b"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/038-2b8c450b.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 85234,
+              "mau": "#7d6f64"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/039-c9baeaa8.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 80910,
+              "mau": "#bcb6ad"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/040-11a8bb0d.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 97766,
+              "mau": "#ada69a"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/041-f20e6316.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 79882,
+              "mau": "#c2beb9"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/042-7e2d0736.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 83876,
+              "mau": "#b5a99b"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/043-03c9394f.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 93928,
+              "mau": "#c5bfb8"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/044-1e0ac5c9.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 123966,
+              "mau": "#aaa49d"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/045-63e26b11.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 101656,
+              "mau": "#b1ada7"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/046-802caa66.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 109270,
+              "mau": "#b5afa8"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/047-feebadd8.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 95426,
+              "mau": "#acaaa6"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/048-60edd0e9.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 79502,
+              "mau": "#8d99a0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-4/049-8446c833.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 116540,
+              "mau": "#7a776f"
+            }
+          ]
+        },
+        {
+          "so": 5,
+          "slug": "chuong-5",
+          "ten": "Bụi tre",
+          "moTa": "Gióng ra trận. Sắt và đồng đâm không chết được quân Ân, mà phía bên kia cũng có một kẻ xuyên không.",
+          "anh": {
+            "f": "vang-nien-so-khoi/chuong-5/bia-11c8cf81.webp",
+            "w": 756,
+            "h": 425,
+            "mau": "#61675e"
+          },
+          "trang": [
+            {
+              "f": "vang-nien-so-khoi/chuong-5/001-0a26e912.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 70968,
+              "mau": "#9c8f8d"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/002-4652534f.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 69272,
+              "mau": "#b0aaa3"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/003-66c36534.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 93750,
+              "mau": "#b6b4b0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/004-f6e6800b.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 69244,
+              "mau": "#837573"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/005-0cb97c32.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 92774,
+              "mau": "#76726f"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/006-38167cd8.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 115518,
+              "mau": "#31302a"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/007-74877792.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 87976,
+              "mau": "#bcb9b3"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/008-619a0404.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 104186,
+              "mau": "#bcb8b5"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/009-60b1770a.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 76570,
+              "mau": "#c3bbb3"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/010-90fcc468.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 84230,
+              "mau": "#bcb6af"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/011-60e5ea5c.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 67662,
+              "mau": "#b0a99c"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/012-b68693b6.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 67798,
+              "mau": "#b2ada5"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/013-d45419b0.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 80994,
+              "mau": "#a9a8a4"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/014-b0179a20.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 64880,
+              "mau": "#bdb7b0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/015-cbeeb11f.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 74544,
+              "mau": "#c3bdb6"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/016-2574f939.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 59198,
+              "mau": "#a5a6a1"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/017-6b63d22e.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 108282,
+              "mau": "#a5a7a7"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/018-211378ea.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 100598,
+              "mau": "#8e9394"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/019-2d8edfc4.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 120896,
+              "mau": "#a69d92"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/020-f3a719fe.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 83752,
+              "mau": "#aba8a0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/021-c9988491.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 112248,
+              "mau": "#797168"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/022-5d0226b1.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 71474,
+              "mau": "#a8a399"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/023-8428407f.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 127856,
+              "mau": "#a2a2a0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/024-2cc415c7.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 82752,
+              "mau": "#7b7678"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/025-a7392707.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 101190,
+              "mau": "#857f78"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/026-a5fbf222.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 126382,
+              "mau": "#8e8d89"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/027-bab568cd.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 124150,
+              "mau": "#b3aea7"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/028-dc58d7b3.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 102780,
+              "mau": "#aea8a1"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/029-d602c3b9.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 39112,
+              "mau": "#a7a296"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/030-11dd84ad.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 108010,
+              "mau": "#91999d"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/031-6c985161.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 99562,
+              "mau": "#a5a099"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/032-66640362.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 79826,
+              "mau": "#bab0a8"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/033-9c4d36c3.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 102904,
+              "mau": "#7f786f"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/034-75684260.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 105132,
+              "mau": "#a19f9d"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/035-ae0272ff.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 106804,
+              "mau": "#b3afaa"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/036-a7d70b5c.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 82348,
+              "mau": "#b7afa9"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/037-48d85c8d.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 68078,
+              "mau": "#a59d96"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/038-71a314a3.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 125012,
+              "mau": "#909292"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/039-bd1322e9.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 99558,
+              "mau": "#a1a19d"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/040-0f16cb27.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 122184,
+              "mau": "#99918d"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/041-2cdbff09.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 93924,
+              "mau": "#9ba0a0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/042-2b842b9e.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 89846,
+              "mau": "#7f7f7f"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/043-f4af185d.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 91024,
+              "mau": "#b0afab"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/044-eefc045b.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 92916,
+              "mau": "#b3aba0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/045-9653ed31.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 75352,
+              "mau": "#929290"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/046-bfc84144.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 104178,
+              "mau": "#818a8b"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/047-62306f3d.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 75300,
+              "mau": "#bfbbb5"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/048-7b589027.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 76992,
+              "mau": "#b1aca2"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/049-4d7258a4.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 114594,
+              "mau": "#9da09c"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/050-36a5125e.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 149336,
+              "mau": "#727471"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/051-e598ffd3.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 89594,
+              "mau": "#acaaa6"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/052-b1e653c0.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 72114,
+              "mau": "#797979"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/053-57870ec8.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 121384,
+              "mau": "#a9a39e"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/054-61b9edfa.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 78628,
+              "mau": "#a39e94"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/055-72c1c452.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 77092,
+              "mau": "#b0a9a0"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/056-87389a7e.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 78632,
+              "mau": "#c3bbb3"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/057-d11798d3.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 82448,
+              "mau": "#999690"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/058-0d8e3584.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 74874,
+              "mau": "#66686a"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/059-d1e0a80e.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 83176,
+              "mau": "#999690"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/060-8fdd8615.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 71432,
+              "mau": "#898b8d"
+            },
+            {
+              "f": "vang-nien-so-khoi/chuong-5/061-10e2c4ce.webp",
+              "w": 756,
+              "h": 1346,
+              "b": 70794,
+              "mau": "#918885"
             }
           ]
         }

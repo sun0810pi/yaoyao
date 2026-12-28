@@ -7,6 +7,26 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "headers": [
-    { "source": "/(anh|font|tinh)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+    {
+      "source": "/(anh|font|tinh)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/truyen/luu-nien-quy-ky/thanh-giong",
+      "destination": "/truyen/luu-nien-quy-ky/vang-nien-so-khoi",
+      "permanent": false
+    },
+    {
+      "source": "/truyen/luu-nien-quy-ky/thanh-giong/:chuong",
+      "destination": "/truyen/luu-nien-quy-ky/vang-nien-so-khoi/:chuong",
+      "permanent": false
+    }
   ]
 }

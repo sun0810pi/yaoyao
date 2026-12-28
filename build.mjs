@@ -11,7 +11,14 @@ const MIEN = process.env.VERCEL_PROJECT_PRODUCTION_URL ? 'https://' + process.en
 
 await rm(DIST, { recursive: true, force: true });
 await mkdir(path.join(DIST, 'tinh'), { recursive: true });
-await cp(path.join(GOC, 'anh'), path.join(DIST, 'anh'), { recursive: true });
+await cp(path.join(GOC, 'anh'), path.join(DIST, 'anh'), { recursive: true, filter: f => !f.endsWith('.goi') });
+// Mỗi chương là một file trang.goi gồm các ảnh nối nhau; tách ra thành từng ảnh
+for (const p of d.phan) for (const c of p.chuong) {
+  const goi = await readFile(path.join(GOC, 'anh', p.slug, c.slug, 'trang.goi'));
+  let i = 0;
+  for (const t of c.trang) await writeFile(path.join(DIST, 'anh', t.f), goi.subarray(i, i += t.b));
+  if (i !== goi.length) throw new Error(`File trang.goi của ${p.slug}/${c.slug} bị lệch, hãy thêm lại chương này.`);
+}
 await cp(path.join(GOC, 'font'), path.join(DIST, 'font'), { recursive: true });
 
 const R = GOP ? '' : '/';
@@ -48,9 +55,15 @@ const ayaoNgoi = `<button class="ayao-ngoi" type="button" aria-label="Chào A Ya
 const thanhTren = `<header class="dau"><a class="dau-logo" href="${nha}"><img src="${WEB}" width="599" height="120" alt="${e(d.web)}"></a></header>`;
 const chanTrang = `<footer class="chan"><img src="${WEB}" width="599" height="120" alt="${e(d.web)}" loading="lazy"><p>${e(d.ten)}. Tác giả: ${e(d.tacGia)}.</p></footer>`;
 
+// Tên phần trên bìa: tối đa hai dòng cân nhau, chữ tự nhỏ lại khi tên dài
+function chuBia(ten) {
+  const w = ten.split(' '), g = Math.ceil(w.length / 2);
+  const dong = w.length > 1 ? [w.slice(0, g).join(' '), w.slice(g).join(' ')] : w;
+  return `<b style="font-size:${Math.min(25, 190 / Math.max(...dong.map(x => x.length))).toFixed(1)}cqw">${dong.map(e).join('<br>')}</b>`;
+}
 const bia = (p, ut) => `<span class="bia"${GOP ? '' : ` style="view-transition-name:bia-${p.slug}"`}>
 <img src="${A(p.bia.f)}" width="${p.bia.w}" height="${p.bia.h}" alt="Bìa phần ${p.so}: ${e(p.ten)}" style="background:${p.bia.mau}"${ut ? '' : ' loading="lazy"'} decoding="async">
-${p.biaCoChu ? '' : `<span class="bia-chu" aria-hidden="true"><img src="${LOGO}" width="632" height="131" alt=""><b>${e(p.ten).split(' ').join('<br>')}</b><i>Phần ${p.so}</i></span>`}</span>`;
+${p.biaCoChu ? '' : `<span class="bia-chu" aria-hidden="true"><img src="${LOGO}" width="632" height="131" alt="">${chuBia(p.ten)}<i>Phần ${p.so}</i></span>`}</span>`;
 const anhChuong = (c, k) => `<span class="canh"><img src="${A(c.anh.f)}" width="${c.anh.w}" height="${c.anh.h}" alt="" style="background:${c.anh.mau}" loading="lazy" decoding="async"><b>${e(c.ten)}</b><i class="vach" data-vach="${k}"></i></span>`;
 const nutDoc = ps => `<a class="nut chinh" data-doc-tiep="${ps.length > 1 ? '' : ps[0].slug + '/'}" href="${uChuong(ps[0], ps[0].chuong[0])}">${I.doc}<span>Đọc từ chương 1</span></a>`;
 
@@ -67,8 +80,8 @@ function trangChu() {
 </section>
 <div class="cac-ke">
 ${phan.map((p, i) => `<section class="ke" aria-labelledby="ke-${p.slug}">
-<h2 id="ke-${p.slug}"><a href="${uPhan(p)}">Phần ${p.so}: ${e(p.ten)}</a></h2>${i ? '' : ayaoNgoi}
-<div class="truot"><button class="mui trai" aria-label="Cuộn sang trái" hidden>${I.lui}</button>
+<h2 id="ke-${p.slug}"><a href="${uPhan(p)}">Phần ${p.so}: ${e(p.ten)}</a></h2>
+<div class="truot">${i ? '' : ayaoNgoi}<button class="mui trai" aria-label="Cuộn sang trái" hidden>${I.lui}</button>
 <ul class="day"><li class="o-bia"><a href="${uPhan(p)}">${bia(p)}</a></li>
 ${p.chuong.map(c => `<li class="o-chuong"><a href="${uChuong(p, c)}">${anhChuong(c, khoa(p, c))}<span class="ten-o">Chương ${c.so}: ${e(c.ten)}</span><span class="phu">${c.trang.length} trang</span></a></li>`).join('\n')}</ul>
 <button class="mui phai" aria-label="Cuộn sang phải" hidden>${I.toi}</button></div></section>`).join('\n')}
